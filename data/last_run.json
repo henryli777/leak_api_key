@@ -1,8 +1,8 @@
 {
-  "build_time": "2026-12-17T08:01:22+08:00",
-  "build_time_cn": "2026-12-17T08:01:22+08:00",
+  "build_time": "2026-12-17T13:45:56+08:00",
+  "build_time_cn": "2026-12-17T13:45:56+08:00",
   "collection_status": "partial",
-  "new_findings": 25,
+  "new_findings": 0,
   "query_count": 22,
   "severity_counts": {
     "high": 113036,
@@ -27,7 +27,7 @@
       "queries": 1,
       "requests": 3,
       "retries": 2,
-      "retry_wait_seconds": 17.0,
+      "retry_wait_seconds": 9.0,
       "skipped": false,
       "source": "github",
       "status": "failed"
