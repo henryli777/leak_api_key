@@ -1,12 +1,12 @@
 {
-  "build_time": "2026-12-20T12:54:12+08:00",
-  "build_time_cn": "2026-12-20T12:54:12+08:00",
+  "build_time": "2026-12-20T20:04:47+08:00",
+  "build_time_cn": "2026-12-20T20:04:47+08:00",
   "collection_status": "partial",
-  "new_findings": 108,
+  "new_findings": 50,
   "query_count": 22,
   "severity_counts": {
-    "high": 113309,
-    "medium": 2616
+    "high": 113356,
+    "medium": 2619
   },
   "source_hits": {
     "github": 24,
@@ -18,16 +18,16 @@
       "completed_queries": 1,
       "deferred_content_requests": 0,
       "deferred_queries": 10,
-      "errors": 1,
+      "errors": 3,
       "failed_queries": 1,
       "failed_requests": 1,
       "hits": 24,
       "message": "github: cooldown_deferred_rate_limited HTTP 429",
       "planned_queries": 12,
       "queries": 2,
-      "requests": 15,
-      "retries": 0,
-      "retry_wait_seconds": 0.0,
+      "requests": 17,
+      "retries": 2,
+      "retry_wait_seconds": 7.0,
       "skipped": false,
       "source": "github",
       "status": "partial"
@@ -53,10 +53,10 @@
     }
   ],
   "timezone": "Asia/Shanghai",
-  "total_findings": 115925,
+  "total_findings": 115975,
   "type_counts": {
-    "base_url": 2548,
-    "credential_pair": 113308,
+    "base_url": 2551,
+    "credential_pair": 113355,
     "provider_config": 69
   }
 }
