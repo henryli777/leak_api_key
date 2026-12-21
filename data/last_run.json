@@ -1,12 +1,12 @@
 {
-  "build_time": "2026-12-21T05:33:25+08:00",
-  "build_time_cn": "2026-12-21T05:33:25+08:00",
+  "build_time": "2026-12-21T13:29:46+08:00",
+  "build_time_cn": "2026-12-21T13:29:46+08:00",
   "collection_status": "partial",
   "new_findings": 22,
   "query_count": 22,
   "severity_counts": {
-    "high": 113401,
-    "medium": 2625
+    "high": 113421,
+    "medium": 2627
   },
   "source_hits": {
     "github": 24,
@@ -44,7 +44,7 @@
       "message": "",
       "planned_queries": 10,
       "queries": 10,
-      "requests": 13,
+      "requests": 12,
       "retries": 0,
       "retry_wait_seconds": 0.0,
       "skipped": false,
@@ -53,10 +53,10 @@
     }
   ],
   "timezone": "Asia/Shanghai",
-  "total_findings": 116026,
+  "total_findings": 116048,
   "type_counts": {
-    "base_url": 2557,
-    "credential_pair": 113400,
+    "base_url": 2559,
+    "credential_pair": 113420,
     "provider_config": 69
   }
 }
