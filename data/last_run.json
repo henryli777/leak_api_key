@@ -1,6 +1,6 @@
 {
-  "build_time": "2026-12-25T13:54:26+08:00",
-  "build_time_cn": "2026-12-25T13:54:26+08:00",
+  "build_time": "2026-12-25T21:39:04+08:00",
+  "build_time_cn": "2026-12-25T21:39:04+08:00",
   "collection_status": "partial",
   "new_findings": 0,
   "query_count": 22,
@@ -27,7 +27,7 @@
       "queries": 1,
       "requests": 3,
       "retries": 2,
-      "retry_wait_seconds": 10.0,
+      "retry_wait_seconds": 12.0,
       "skipped": false,
       "source": "github",
       "status": "failed"
