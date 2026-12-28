@@ -1,11 +1,11 @@
 {
-  "build_time": "2026-12-28T14:14:11+08:00",
-  "build_time_cn": "2026-12-28T14:14:11+08:00",
+  "build_time": "2026-12-29T00:29:19+08:00",
+  "build_time_cn": "2026-12-29T00:29:19+08:00",
   "collection_status": "partial",
-  "new_findings": 4,
+  "new_findings": 3,
   "query_count": 22,
   "severity_counts": {
-    "high": 127963,
+    "high": 127966,
     "medium": 2676
   },
   "source_hits": {
@@ -53,10 +53,10 @@
     }
   ],
   "timezone": "Asia/Shanghai",
-  "total_findings": 130639,
+  "total_findings": 130642,
   "type_counts": {
     "base_url": 2607,
-    "credential_pair": 127962,
+    "credential_pair": 127965,
     "provider_config": 70
   }
 }
