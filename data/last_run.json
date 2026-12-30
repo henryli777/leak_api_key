@@ -1,8 +1,8 @@
 {
-  "build_time": "2026-12-30T07:32:04+08:00",
-  "build_time_cn": "2026-12-30T07:32:04+08:00",
+  "build_time": "2026-12-30T14:11:12+08:00",
+  "build_time_cn": "2026-12-30T14:11:12+08:00",
   "collection_status": "partial",
-  "new_findings": 6,
+  "new_findings": 0,
   "query_count": 22,
   "severity_counts": {
     "high": 127981,
@@ -44,7 +44,7 @@
       "message": "",
       "planned_queries": 10,
       "queries": 10,
-      "requests": 11,
+      "requests": 10,
       "retries": 0,
       "retry_wait_seconds": 0.0,
       "skipped": false,
