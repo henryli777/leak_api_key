@@ -1,11 +1,11 @@
 {
-  "build_time": "2026-12-31T14:10:15+08:00",
-  "build_time_cn": "2026-12-31T14:10:15+08:00",
+  "build_time": "2026-12-31T22:26:06+08:00",
+  "build_time_cn": "2026-12-31T22:26:06+08:00",
   "collection_status": "partial",
-  "new_findings": 2,
+  "new_findings": 4786,
   "query_count": 22,
   "severity_counts": {
-    "high": 128000,
+    "high": 132786,
     "medium": 2683
   },
   "source_hits": {
@@ -44,7 +44,7 @@
       "message": "",
       "planned_queries": 10,
       "queries": 10,
-      "requests": 11,
+      "requests": 10,
       "retries": 0,
       "retry_wait_seconds": 0.0,
       "skipped": false,
@@ -53,10 +53,10 @@
     }
   ],
   "timezone": "Asia/Shanghai",
-  "total_findings": 130683,
+  "total_findings": 135469,
   "type_counts": {
     "base_url": 2614,
-    "credential_pair": 127999,
+    "credential_pair": 132785,
     "provider_config": 70
   }
 }
